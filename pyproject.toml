@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mirror"
+version = "0.1.0"
+description = "Mirror test and mirror guidance for video-to-spatial-audio models"
+requires-python = ">=3.10"
+# Analysis deps only. The model side (torch, ViSAudio) is installed on the GPU machine.
+dependencies = ["numpy", "soundfile"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["mirror"]

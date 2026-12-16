@@ -1,0 +1,4 @@
+clip,position,note
+# One row per clip in clips/prepared/. position: -1 far left, 0 centre, +1 far right.
+# Example:
+# keys_01,-0.7,keys jingling on the left
