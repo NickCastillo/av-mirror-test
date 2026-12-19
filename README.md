@@ -18,6 +18,8 @@ The first model tested is [ViSAudio](https://github.com/kszpxxzmc/ViSAudio). Its
 
 Videos, weights and generated audio live in Google Drive (`MyDrive/mirror-test/`), not in git.
 
+Colab runs Python 3.13, but ViSAudio pins torch 2.5.1, which doesn't support it. `colab/requirements.lock.txt` pins torch 2.6.0 (CUDA 12.4) and versions of ViSAudio's other dependencies that ship Python 3.13 builds. The notebook installs ViSAudio itself with `--no-deps`.
+
 ## Mac setup
 
 ```bash
